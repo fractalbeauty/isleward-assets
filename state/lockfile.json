@@ -2,8 +2,8 @@
     "spritesheets": [
         {
             "configHash": "19e8f5f7cce7a89",
-            "fileHash": "dcd624dbc8e5d85c",
-            "fileHashSince": 1793854321613,
+            "fileHash": "a983e6b468ea77d0",
+            "fileHashSince": 1796449674800,
             "id": "abilityIcons"
         },
         {
@@ -482,14 +482,14 @@
         },
         {
             "configHash": "3ac96dd96645ef75",
-            "fileHash": "48c1246192e7ebf3",
-            "fileHashSince": 1790305768412,
+            "fileHash": "7547018c5919b3a1",
+            "fileHashSince": 1796449674801,
             "id": "iwd-trials-of-the-abyss/bigObjects"
         },
         {
             "configHash": "3e2968948d019dd",
-            "fileHash": "b5343753a0fbb5f7",
-            "fileHashSince": 1742698952657,
+            "fileHash": "a1e2ab0bf0a6ed07",
+            "fileHashSince": 1796449674801,
             "id": "iwd-trials-of-the-abyss/walls"
         },
         {
