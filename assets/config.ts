@@ -485,6 +485,14 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
   sheetStubMod("iwd-blisterwind", "objects", 8),
   sheetStubMod("iwd-blisterwind", "bigObjects", 8),
   sheetStubMod("iwd-blisterwind", "bigObjectsExtended", 8),
+  sheetStubMod("iwd-blisterwind", "attacks", 8),
+  sheetStubMod("iwd-blisterwind", "bigSkins", 24),
+  sheetStubMod("iwd-blisterwind", "doodads", 8),
+  sheetStubMod("iwd-blisterwind", "tiledExtended", 8),
+  sheetStubMod("iwd-blisterwind", "walls2", 8),
+
+  // iwd-construction
+  sheetStubMod("iwd-construction", "items", 64),
 
   // iwd-cosmetics
   {
@@ -534,9 +542,20 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
       sprite(7, 8, "Red Macaw"),
     ],
   },
+  sheetStubMod("iwd-cosmetics", "items", 64),
+  sheetStubMod("iwd-cosmetics", "ui", 24),
+
+  // iwd-crews
+  sheetStubMod("iwd-crews", "items", 64),
+
+  // iwd-ctf
+  sheetStubMod("iwd-ctf", "bigObjects", 24),
 
   // iwd-fast-travel
   sheetStubMod("iwd-fast-travel", "worldSprites", 8),
+
+  // iwd-fishing
+  sheetStubMod("iwd-fishing", "fishing", 64),
 
   // iwd-fjolgard
   {
@@ -558,6 +577,12 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
   sheetStubMod("iwd-fjolgard", "objects", 8),
   sheetStubMod("iwd-fjolgard", "doodads", 8),
   sheetStubMod("iwd-fjolgard", "bigObjects", 24),
+  sheetStubMod("iwd-fjolgard", "items", 64),
+  sheetStubMod("iwd-fjolgard", "characters", 8),
+  sheetStubMod("iwd-fjolgard", "image", 16),
+
+  // iwd-flasks
+  sheetStubMod("iwd-flasks", "items", 64),
 
   // iwd-gaekatla-temple
   {
@@ -584,6 +609,18 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
   },
   sheetStubMod("iwd-gaekatla-temple", "attacks", 8),
   sheetStubMod("iwd-gaekatla-temple", "gaekatlaBigObjects", 24),
+  sheetStubMod("iwd-gaekatla-temple", "statusEffects", 64),
+
+  // iwd-gardening
+  sheetStubMod("iwd-gardening", "food", 64),
+  sheetStubMod("iwd-gardening", "plants", 8),
+  sheetStubMod("iwd-gardening", "plants-big", 24),
+  sheetStubMod("iwd-gardening", "gardener", 8),
+
+  // iwd-leagues
+  sheetStubMod("iwd-leagues", "discord", 256),
+  sheetStubMod("iwd-leagues", "steam", 256),
+  sheetStubMod("iwd-leagues", "iwd-w", 36),
 
   // iwd-mail
   sheetStubMod("iwd-mail", "worldSprites", 8),
@@ -651,9 +688,26 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
       sprite(7, 1, "Rime Rabbit"),
     ],
   },
+  sheetStubMod("iwd-merrywinter", "raceShopItems", 64),
+  sheetStubMod("iwd-merrywinter", "raceSledItems", 96),
+  sheetStubMod("iwd-merrywinter", "winterSongbook", 24),
+  sheetStubMod("iwd-merrywinter", "iceRaceSleds", 24),
+  sheetStubMod("iwd-merrywinter", "iceRaceTerrain", 8),
+
+  // iwd-mining-jewelcrafting
+  sheetStubMod("iwd-mining-jewelcrafting", "cut-gems", 64),
+  sheetStubMod("iwd-mining-jewelcrafting", "raw-gems", 64),
+  sheetStubMod("iwd-mining-jewelcrafting", "ore-items", 64),
+  sheetStubMod("iwd-mining-jewelcrafting", "metal-bars", 64),
+  sheetStubMod("iwd-mining-jewelcrafting", "pickaxes", 64),
+  sheetStubMod("iwd-mining-jewelcrafting", "design-books", 64),
+  sheetStubMod("iwd-mining-jewelcrafting", "eclipse-shard", 64),
+  sheetStubMod("iwd-mining-jewelcrafting", "veins", 8),
+  sheetStubMod("iwd-mining-jewelcrafting", "rich-veins", 8),
 
   // iwd-misc-events
   sheetStubMod("iwd-misc-events", "spawnAnimation", 8),
+  sheetStubMod("iwd-misc-events", "items", 64),
 
   // iwd-mounts
   {
@@ -672,8 +726,15 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
     ],
   },
 
+  // iwd-patreon
+  sheetStubMod("iwd-patreon", "items", 64),
+
   // iwd-pets
   sheetStubMod("iwd-pets", "pets", 8),
+  sheetStubMod("iwd-pets", "cages", 64),
+
+  // iwd-quest-hubs
+  sheetStubMod("iwd-quest-hubs", "worldSprites", 24),
 
   // iwd-ranger
   {
@@ -723,6 +784,10 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
   sheetStubMod("iwd-souls-moor", "skins", 8), // TODO
   sheetStubMod("iwd-souls-moor", "pumpkinSkelly", 8),
   sheetStubMod("iwd-souls-moor", "tiles", 8),
+  sheetStubMod("iwd-souls-moor", "mobs", 8),
+  sheetStubMod("iwd-souls-moor", "bigMobs", 24),
+  sheetStubMod("iwd-souls-moor", "bosses", 24),
+  sheetStubMod("iwd-souls-moor", "emoji", 24),
 
   // iwd-summer-fest
   {
@@ -773,10 +838,12 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
   sheetStubMod("iwd-summer-fest", "walls", 8),
   sheetStubMod("iwd-summer-fest", "objects", 8),
   sheetStubMod("iwd-summer-fest", "bigObjects", 8),
+  sheetStubMod("iwd-summer-fest", "emoji", 24),
 
   // iwd-trading
   sheetStubMod("iwd-trading", "worldSprites", 8),
   sheetStubMod("iwd-trading", "bigWorldSprites", 24),
+  sheetStubMod("iwd-trading", "itemSprites", 64),
 
   // iwd-trials-of-the-abyss
   {
@@ -788,6 +855,7 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
   sheetStubMod("iwd-trials-of-the-abyss", "bigObjects", 24),
   sheetStubMod("iwd-trials-of-the-abyss", "walls", 8),
   sheetStubMod("iwd-trials-of-the-abyss", "tilesExtended", 24),
+  sheetStubMod("iwd-trials-of-the-abyss", "tempestShrine", 24),
 
   // iwd-valentines
   {

@@ -97,6 +97,19 @@ const getModImages = async (): Promise<ModImages> => {
   return modImages;
 };
 
+const warnUnlistedModImages = (modImages: ModImages) => {
+  const listed = new Set(
+    SPRITESHEET_CONFIGS.map((config) => new URL(config.url).pathname.slice(1)),
+  );
+  const unlisted = Object.keys(modImages).filter((key) => !listed.has(key));
+  if (unlisted.length > 0) {
+    warn(`${unlisted.length} mod images are not listed in config.ts:`);
+    for (const key of unlisted) {
+      warn(`  ${key}`);
+    }
+  }
+};
+
 const downloadSpritesheet = async (
   config: SpritesheetConfig,
   modImages: ModImages,
@@ -411,6 +424,7 @@ const run = async (args: string[]): Promise<boolean> => {
     await fs.mkdir("./public/sprites", { recursive: true });
 
     const modImages = await getModImages();
+    warnUnlistedModImages(modImages);
 
     for (const config of configsToProcess) {
       const res = await downloadSpritesheet(config, modImages);
