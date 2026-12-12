@@ -115,6 +115,12 @@
             "id": "questItems"
         },
         {
+            "configHash": "81d4db89c5cad0fe",
+            "fileHash": "e54f3d4b75e36708",
+            "fileHashSince": 1797107639790,
+            "id": "runeItems"
+        },
+        {
             "configHash": "8045516e10214a16",
             "fileHash": "dddb7fbfa1bf06dc",
             "fileHashSince": 1742698952656,
@@ -187,6 +193,420 @@
             "id": "feature-cards/mobs"
         },
         {
+            "configHash": "1bfdb49b74668b1e",
+            "fileHash": "ba8a8b439b19405b",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/albino-serpent"
+        },
+        {
+            "configHash": "47466b253225aa63",
+            "fileHash": "c14255de3b1ffabd",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/alligator"
+        },
+        {
+            "configHash": "4239cd9ec85acb59",
+            "fileHash": "bed8908fd9d3d9c8",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/arachnid"
+        },
+        {
+            "configHash": "528c6159ffb236c4",
+            "fileHash": "b8341fbd8a30af59",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/bandit"
+        },
+        {
+            "configHash": "aa8cca27d9ec25fa",
+            "fileHash": "b14acc8a9565bb0d",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/bera-the-blade"
+        },
+        {
+            "configHash": "6fa0b698ebda68ec",
+            "fileHash": "a6421250ba7d4fe7",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/blue-maw-below"
+        },
+        {
+            "configHash": "537b889fff0b98b5",
+            "fileHash": "6396c52245ed83a0",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/bunny"
+        },
+        {
+            "configHash": "9072563c437880c",
+            "fileHash": "4a0539643b6eca33",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/cards"
+        },
+        {
+            "configHash": "5f2b79922324b790",
+            "fileHash": "bebf2b9ed51e40f",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/crab"
+        },
+        {
+            "configHash": "d9da48ad2f4f1844",
+            "fileHash": "48c955e2febb58ed",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/crystal-snail"
+        },
+        {
+            "configHash": "ffed80fec4d4630e",
+            "fileHash": "d2174b3d4dd31a8",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/crystal-whelk"
+        },
+        {
+            "configHash": "dd01b06b73091f75",
+            "fileHash": "945f88763ba66dfe",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/dire-rat"
+        },
+        {
+            "configHash": "34c82001a5df1efd",
+            "fileHash": "7d9372957d85493d",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/dragon"
+        },
+        {
+            "configHash": "1974e01ea2d333d1",
+            "fileHash": "6a885d9f856b61fa",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/eagle"
+        },
+        {
+            "configHash": "8d5fc48b0d7d400e",
+            "fileHash": "9fbe99b8c54afd18",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/elk"
+        },
+        {
+            "configHash": "94acd4f566265c65",
+            "fileHash": "5257447ef5d17bd2",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/flamingo"
+        },
+        {
+            "configHash": "d8114972e83be683",
+            "fileHash": "e200747f4948384c",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/frog"
+        },
+        {
+            "configHash": "5b9f3b9004e5f10f",
+            "fileHash": "25098bb6de0b812f",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/frost-crab"
+        },
+        {
+            "configHash": "504d96b167dbf230",
+            "fileHash": "b882c2c88c6df188",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/green-spiderling"
+        },
+        {
+            "configHash": "25df0abd1c2545ed",
+            "fileHash": "dcb241fad65d2a76",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/hatchling"
+        },
+        {
+            "configHash": "fecbdffd2733a6d",
+            "fileHash": "7060b192c1d0c38b",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/haunted-eggplant"
+        },
+        {
+            "configHash": "917dd190716594d4",
+            "fileHash": "a6d79a6e7fa071b4",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/haunted-pumpkin"
+        },
+        {
+            "configHash": "ca66a57a15758b08",
+            "fileHash": "5d473249dc6911d4",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/hollowspell-wizard"
+        },
+        {
+            "configHash": "190ff5931da699c2",
+            "fileHash": "456b84d86bf5e942",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/icktooth"
+        },
+        {
+            "configHash": "4b798ed65d6c3e1a",
+            "fileHash": "958eed1e70ae828",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/ironskull-goat"
+        },
+        {
+            "configHash": "fb5a5bfeafa5a5d8",
+            "fileHash": "7f19f6f00167f9bc",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/lava-golem"
+        },
+        {
+            "configHash": "d868ec85af1a11ee",
+            "fileHash": "a18a1c2bcb70f8a",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/lord-creep"
+        },
+        {
+            "configHash": "5f3a9c32d00f01e9",
+            "fileHash": "9711641019169fad",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/lord-squash"
+        },
+        {
+            "configHash": "2fcfb00882db56c",
+            "fileHash": "9d0aacc3426db8cb",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/m-ogresh"
+        },
+        {
+            "configHash": "f39497bfec5d5dc2",
+            "fileHash": "711b6bd7375c779e",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/moon-maddened-wretch"
+        },
+        {
+            "configHash": "bc7fc76992ec82e7",
+            "fileHash": "a122377f5cde71d3",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/moonbound-acolyte"
+        },
+        {
+            "configHash": "638c120392b3db68",
+            "fileHash": "16afddfe987b1c48",
+            "fileHashSince": 1797107639790,
+            "id": "iwd-bestiary/moonbound-cultist"
+        },
+        {
+            "configHash": "f721590cb67a7624",
+            "fileHash": "d29972fa1364f8ad",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/moonbound-sentinel"
+        },
+        {
+            "configHash": "bf0b9aef86f0e572",
+            "fileHash": "7d5de7063b560bcf",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/moontouched-oryx-calf"
+        },
+        {
+            "configHash": "f84b32371b6ebf41",
+            "fileHash": "b1cf1a4caa081f11",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/moontouched-oryx-matriarch"
+        },
+        {
+            "configHash": "fcd7ab288b3aa87b",
+            "fileHash": "228d4d5dafa8d231",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/moontouched-oryx-patriarch"
+        },
+        {
+            "configHash": "fa07993fa5f0ea3f",
+            "fileHash": "8a28388594641857",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/mud-crab"
+        },
+        {
+            "configHash": "9181588034d173b1",
+            "fileHash": "e73d059729a9f150",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/nyxaliss"
+        },
+        {
+            "configHash": "a39c42cb0ce27075",
+            "fileHash": "54dec0d0950c211f",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/oryx-calf"
+        },
+        {
+            "configHash": "8d0a8fa334ea31ef",
+            "fileHash": "a1f304eb69276105",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/oryx-matriarch"
+        },
+        {
+            "configHash": "3a2ef30702fbaaf0",
+            "fileHash": "285bbf2c3d3a7dd7",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/oryx-patriarch"
+        },
+        {
+            "configHash": "442361aaa1b71170",
+            "fileHash": "30319a1068f26913",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/overgrown-beaver"
+        },
+        {
+            "configHash": "b7040987d00f7643",
+            "fileHash": "fc653874a39f19ca",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/penguin"
+        },
+        {
+            "configHash": "ce9f532781810f31",
+            "fileHash": "63b6d13ccd1c66b8",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/radulos"
+        },
+        {
+            "configHash": "daef8436cb9170a3",
+            "fileHash": "ac3d6a8d5cf83546",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/red-spiderling"
+        },
+        {
+            "configHash": "4bd42ef53c2fa619",
+            "fileHash": "a6938cbe667e06f1",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/risen-eggplant"
+        },
+        {
+            "configHash": "b1d0749e0f15ca4c",
+            "fileHash": "6e1fc751179e0fc1",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/risen-pumpkin"
+        },
+        {
+            "configHash": "896dce890fbe92e",
+            "fileHash": "877d81848a61a7fe",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/rude-holf"
+        },
+        {
+            "configHash": "82f04dbd83c00c76",
+            "fileHash": "826c252faaaa9fbb",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/scarlet-serpent"
+        },
+        {
+            "configHash": "eb9d8a38de09360e",
+            "fileHash": "aa486bb75e083fb2",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/seagull"
+        },
+        {
+            "configHash": "3f0a8292a87a525a",
+            "fileHash": "140165c62c02979d",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/sewer-giant-rat"
+        },
+        {
+            "configHash": "6df650e0751efc8a",
+            "fileHash": "7a063615828be19e",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/sewer-rat"
+        },
+        {
+            "configHash": "d579cdc6d5472d86",
+            "fileHash": "b39548ae6c864d62",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/snakelet"
+        },
+        {
+            "configHash": "da1939de857d0264",
+            "fileHash": "656816a10541903b",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/soul-nibbler"
+        },
+        {
+            "configHash": "88490215017322d0",
+            "fileHash": "4da5aa69fe79dec8",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/soulcarved-warrior"
+        },
+        {
+            "configHash": "398cb658ff777bbc",
+            "fileHash": "7a4521e316f28845",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/soulstorm-revenant"
+        },
+        {
+            "configHash": "5321a82b7d2fc297",
+            "fileHash": "56af3956ef6d64fe",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/stinktooth"
+        },
+        {
+            "configHash": "26eef1140d4428f",
+            "fileHash": "ac8f8e595d68d4c7",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/stone-golem"
+        },
+        {
+            "configHash": "f28f59b79011c7c0",
+            "fileHash": "a59811b57695bb01",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/sundfehr"
+        },
+        {
+            "configHash": "d5efbfcac55db05f",
+            "fileHash": "c419794adbdc3a4c",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/the-sealbreaker"
+        },
+        {
+            "configHash": "bd3e003477532c91",
+            "fileHash": "1958780a286ee3d9",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/the-sunrender"
+        },
+        {
+            "configHash": "11ef3126ca795f1b",
+            "fileHash": "6d9fdc11be87f9f3",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/the-winter-wobbler"
+        },
+        {
+            "configHash": "590750aca9c8756e",
+            "fileHash": "78e27cb53dfdd02e",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/thumper"
+        },
+        {
+            "configHash": "ef66459755bb4aa8",
+            "fileHash": "3d8653355b0c24a8",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/thunderhorn"
+        },
+        {
+            "configHash": "9e1b7e4607ccb5be",
+            "fileHash": "49be120831b3a465",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/tidepicker"
+        },
+        {
+            "configHash": "eb6a3fa728fa03c0",
+            "fileHash": "270b475aaddc64f9",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/titan-crab"
+        },
+        {
+            "configHash": "4d311cefb109477b",
+            "fileHash": "501ab0b7837d227d",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/violet-serpent"
+        },
+        {
+            "configHash": "68759d4369843e98",
+            "fileHash": "3eb15e47ac0749e0",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/wafs-birthday-waffle-2026"
+        },
+        {
+            "configHash": "b00da5f85331edc4",
+            "fileHash": "d5253f12fe741406",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-bestiary/whelp"
+        },
+        {
             "configHash": "60f497b20d52275",
             "fileHash": "6a836730d6b38a4d",
             "fileHashSince": 1788135944514,
@@ -253,6 +673,42 @@
             "id": "iwd-blisterwind/bigObjectsExtended"
         },
         {
+            "configHash": "26fd8f0b492a7ec9",
+            "fileHash": "13b8128aa1dcab0f",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-blisterwind/attacks"
+        },
+        {
+            "configHash": "4024c18ed36ba10a",
+            "fileHash": "d0484f7c65d1408a",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-blisterwind/bigSkins"
+        },
+        {
+            "configHash": "51c9d1227606f1a",
+            "fileHash": "e6cd26a884ffd478",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-blisterwind/doodads"
+        },
+        {
+            "configHash": "3c1e07bf20c43577",
+            "fileHash": "48200e98ef92230e",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-blisterwind/tiledExtended"
+        },
+        {
+            "configHash": "21f7031fd03ca37c",
+            "fileHash": "15a888bcb6464417",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-blisterwind/walls2"
+        },
+        {
+            "configHash": "aa6b8ee0e78ae32c",
+            "fileHash": "2d969154b247e61f",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-construction/items"
+        },
+        {
             "configHash": "b9887b34418a7ee4",
             "fileHash": "553788818f824cfb",
             "fileHashSince": 1742698952657,
@@ -265,10 +721,40 @@
             "id": "iwd-cosmetics/skins"
         },
         {
+            "configHash": "b275b5f9a0ad9749",
+            "fileHash": "4bb947c863f588f3",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-cosmetics/items"
+        },
+        {
+            "configHash": "b8230a6e5ad1ad96",
+            "fileHash": "50472ed6aa3a2dc",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-cosmetics/ui"
+        },
+        {
+            "configHash": "9f17fe835628b734",
+            "fileHash": "6e4dd6bbe68c00e6",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-crews/items"
+        },
+        {
+            "configHash": "5897455261fd7f22",
+            "fileHash": "971efb8e17fd91c3",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-ctf/bigObjects"
+        },
+        {
             "configHash": "be490777ca73fd",
             "fileHash": "acdbbedef4d07830",
             "fileHashSince": 1742698952657,
             "id": "iwd-fast-travel/worldSprites"
+        },
+        {
+            "configHash": "1a4bf7e00207450e",
+            "fileHash": "5659e3051e79cd4",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-fishing/fishing"
         },
         {
             "configHash": "9f282814c9530304",
@@ -307,6 +793,30 @@
             "id": "iwd-fjolgard/bigObjects"
         },
         {
+            "configHash": "5bdfe2c5f3e4e374",
+            "fileHash": "db5cbae190bb3242",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-fjolgard/items"
+        },
+        {
+            "configHash": "36c05e14ba80475d",
+            "fileHash": "2a54734f5ec3f134",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-fjolgard/characters"
+        },
+        {
+            "configHash": "d74282b414acb03f",
+            "fileHash": "e44fa9f821df668f",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-fjolgard/image"
+        },
+        {
+            "configHash": "9031b17d41d343bc",
+            "fileHash": "9def7b8a279766e5",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-flasks/items"
+        },
+        {
             "configHash": "fad5e981f263075d",
             "fileHash": "8b61c55bc0c71bd0",
             "fileHashSince": 1742698952657,
@@ -329,6 +839,54 @@
             "fileHash": "bbb7303542b035e7",
             "fileHashSince": 1742698952657,
             "id": "iwd-gaekatla-temple/gaekatlaBigObjects"
+        },
+        {
+            "configHash": "e620f50c3fb3aa14",
+            "fileHash": "be0eeedaf0617306",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-gaekatla-temple/statusEffects"
+        },
+        {
+            "configHash": "d7b8bf0a04363191",
+            "fileHash": "f95e912ec9f7eab4",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-gardening/food"
+        },
+        {
+            "configHash": "698537e4e088199a",
+            "fileHash": "c171834771c115fa",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-gardening/plants"
+        },
+        {
+            "configHash": "6d9b6b395d002a73",
+            "fileHash": "32f882fa0f440b3c",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-gardening/plants-big"
+        },
+        {
+            "configHash": "ab4badec98255e42",
+            "fileHash": "25771c0961bd75e7",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-gardening/gardener"
+        },
+        {
+            "configHash": "77252cd065657b87",
+            "fileHash": "cb6bf3731ea5ca1e",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-leagues/discord"
+        },
+        {
+            "configHash": "ee2c0d5bb40b5d67",
+            "fileHash": "156c0375f61f918",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-leagues/steam"
+        },
+        {
+            "configHash": "8be72f953f8c234b",
+            "fileHash": "780f8739c495e9b0",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-leagues/iwd-w"
         },
         {
             "configHash": "fc1cb94c7d6944ef",
@@ -361,10 +919,100 @@
             "id": "iwd-merrywinter/skins"
         },
         {
+            "configHash": "c93e3ebc1ee68cf3",
+            "fileHash": "28acc47e09442a54",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-merrywinter/raceShopItems"
+        },
+        {
+            "configHash": "5e09ab9c5261c3fb",
+            "fileHash": "12eec506aa3b5836",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-merrywinter/raceSledItems"
+        },
+        {
+            "configHash": "be59d6faec2d57e0",
+            "fileHash": "544983467ab65da1",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-merrywinter/winterSongbook"
+        },
+        {
+            "configHash": "bf301df312f0ba6",
+            "fileHash": "5b73311f9a54b275",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-merrywinter/iceRaceSleds"
+        },
+        {
+            "configHash": "c3404110d4ac7efa",
+            "fileHash": "7a460b8d585fa4c6",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-merrywinter/iceRaceTerrain"
+        },
+        {
+            "configHash": "1532816dd657111a",
+            "fileHash": "4cc9c356e9efb834",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/cut-gems"
+        },
+        {
+            "configHash": "325273195221467c",
+            "fileHash": "324a2e38fe1dab0d",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/raw-gems"
+        },
+        {
+            "configHash": "bd1b552aafaf2d06",
+            "fileHash": "42816c3f0a3cddc9",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/ore-items"
+        },
+        {
+            "configHash": "428ffd8d8dbb656b",
+            "fileHash": "ebd22ae1b36e550f",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/metal-bars"
+        },
+        {
+            "configHash": "b97cf7a78e3df5ef",
+            "fileHash": "6f1c1bcd057d7b87",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/pickaxes"
+        },
+        {
+            "configHash": "b6b6c03199c17050",
+            "fileHash": "1da15bb941f145d3",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/design-books"
+        },
+        {
+            "configHash": "9c424f3a65aede86",
+            "fileHash": "c750f7cc2b76afeb",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/eclipse-shard"
+        },
+        {
+            "configHash": "bacf552732fff0bc",
+            "fileHash": "e13506efd6907238",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/veins"
+        },
+        {
+            "configHash": "e84a29eeff972514",
+            "fileHash": "41a02bd53d67b009",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-mining-jewelcrafting/rich-veins"
+        },
+        {
             "configHash": "17aea794b95190d4",
             "fileHash": "32f3ecde84aa65c5",
             "fileHashSince": 1742698952657,
             "id": "iwd-misc-events/spawnAnimation"
+        },
+        {
+            "configHash": "275b4bb31a467f75",
+            "fileHash": "ff0fb1b7a220615f",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-misc-events/items"
         },
         {
             "configHash": "d7d73286daffae15",
@@ -379,10 +1027,28 @@
             "id": "iwd-mounts/reins"
         },
         {
+            "configHash": "1bd59ee58c9be58",
+            "fileHash": "e0f30d6477147418",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-patreon/items"
+        },
+        {
             "configHash": "dab2cdf1287201eb",
             "fileHash": "91a0308732c75dc2",
             "fileHashSince": 1742698952657,
             "id": "iwd-pets/pets"
+        },
+        {
+            "configHash": "67752ab03ee43963",
+            "fileHash": "54952549a99c8e03",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-pets/cages"
+        },
+        {
+            "configHash": "527b77b71dc6faf7",
+            "fileHash": "b4994a7ae7fe1423",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-quest-hubs/worldSprites"
         },
         {
             "configHash": "9c00f36c0d89eb5b",
@@ -427,6 +1093,30 @@
             "id": "iwd-souls-moor/tiles"
         },
         {
+            "configHash": "757cc04c2357d1ca",
+            "fileHash": "f167ff078cb1f045",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-souls-moor/mobs"
+        },
+        {
+            "configHash": "a0fdc261b074c19",
+            "fileHash": "b8ba3d86d6a65ca9",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-souls-moor/bigMobs"
+        },
+        {
+            "configHash": "eb2dbd2cfff818f",
+            "fileHash": "c85e9b6448068120",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-souls-moor/bosses"
+        },
+        {
+            "configHash": "88553531fc77eb0c",
+            "fileHash": "46661e404e58dea1",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-souls-moor/emoji"
+        },
+        {
             "configHash": "9af7318e306aed31",
             "fileHash": "b26aae0e208144f1",
             "fileHashSince": 1779583264718,
@@ -463,6 +1153,12 @@
             "id": "iwd-summer-fest/bigObjects"
         },
         {
+            "configHash": "e71264fc6554cc30",
+            "fileHash": "a493a9f84e063ac0",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-summer-fest/emoji"
+        },
+        {
             "configHash": "13120ed9429d1458",
             "fileHash": "a7e0deeeb39ca64e",
             "fileHashSince": 1742698952657,
@@ -473,6 +1169,12 @@
             "fileHash": "9d7339516be83238",
             "fileHashSince": 1742698952657,
             "id": "iwd-trading/bigWorldSprites"
+        },
+        {
+            "configHash": "560eaa44b143b161",
+            "fileHash": "1b137c3f33057ce3",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-trading/itemSprites"
         },
         {
             "configHash": "c4b3fc8c952d1d0b",
@@ -497,6 +1199,12 @@
             "fileHash": "5fa0ef76ca201f85",
             "fileHashSince": 1742698952657,
             "id": "iwd-trials-of-the-abyss/tilesExtended"
+        },
+        {
+            "configHash": "110c453c167b1978",
+            "fileHash": "28538af2a8282d34",
+            "fileHashSince": 1797107639791,
+            "id": "iwd-trials-of-the-abyss/tempestShrine"
         },
         {
             "configHash": "a82700e1e22baa3c",
