@@ -394,6 +394,7 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
     ],
   },
 
+  sheetStubCore("runeItems", 64),
   sheetStubCore("statusEffects", 8),
   sheetStubCore("statusIcons", 8),
   sheetStubCore("tiles", 8),
