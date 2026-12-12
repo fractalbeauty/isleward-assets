@@ -376,6 +376,7 @@ export const SPRITESHEET_CONFIGS: SpritesheetConfig[] = [
   },
 
   sheetStubCore("objects", 8),
+  sheetStubCore("passiveNodes", 64),
   sheetStubCore("portraitIcons", 64), // TODO
 
   {
